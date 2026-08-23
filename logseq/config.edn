@@ -1,0 +1,35 @@
+{:meta/version 1
+
+ ;; Use markdown instead of org-mode for all pages
+ :preferred-format :markdown
+
+ ;; Point Logseq's pages at wiki/ so Claude's output appears directly in the graph
+ :pages-directory "wiki"
+
+ ;; Keep daily journals in their own directory (Logseq creates these automatically)
+ :journals-directory "journals"
+
+ ;; Enable plugins
+ :plugin/enabled? true
+
+ ;; Show the journal on startup
+ :feature/enable-journals? true
+
+ ;; Disable empty bullet points for cleaner Claude-generated pages
+ :ui/show-empty-bullets? false
+
+ :graph/settings {:builtin-pages? false
+                   :journal? true
+                   :orphan-pages? true
+                   :excluded-pages? true}
+
+ :graph/forcesettings {:charge-strength -800
+                        :link-dist 120}
+
+ ;; Pin frequently used pages to the Logseq sidebar — add your own page names here
+ ;; as projects/topics are created (e.g. "homelab-index", "workstation-index")
+ :favorites ["contents" "index"]
+
+ ;; Hide operational/meta files from graph and sidebar — these are for Claude and humans
+ ;; reading the repo, not for Logseq graph navigation
+ :hidden ["CLAUDE" "README" "guide" "schema"]}
