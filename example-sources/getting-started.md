@@ -3,7 +3,7 @@
 This is an example raw source document. Ingest it to see the LLM Wiki pattern in action:
 
 ```
-Ingest sources/getting-started.md
+Ingest example-sources/getting-started.md
 ```
 
 ## About This Wiki

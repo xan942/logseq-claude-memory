@@ -82,7 +82,7 @@ everything.
 
 ## Step 5 — First ingest
 
-`sources/` holds raw input documents you want to stage before their first ingest — config
+`example-sources/` holds raw input documents you want to stage before their first ingest — config
 files, notes, READMEs, troubleshooting logs. `/ingest` files a source's verbatim copy into
 `pages/<project>/` and then synthesizes the relevant `wiki/` pages from it — see
 `schema.md` → Ingest Rules for the full two-step process. Once a source is stored in
@@ -96,7 +96,7 @@ claude   # opens Claude Code with CLAUDE.md loaded automatically
 
 Type in Claude Code:
 ```
-Ingest sources/getting-started.md
+Ingest example-sources/getting-started.md
 ```
 
 Claude will:

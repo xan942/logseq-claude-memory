@@ -14,4 +14,4 @@
 - ## Sources
 
   *No sources yet. Run your first `Ingest` to populate this section — see
-  `sources/getting-started.md` for an example to start with.*
+  `example-sources/getting-started.md` for an example to start with.*

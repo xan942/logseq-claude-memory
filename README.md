@@ -89,7 +89,7 @@ claude
 
 Then type:
 ```
-Ingest sources/getting-started.md
+Ingest example-sources/getting-started.md
 ```
 
 Claude reads `schema.md`, stores the source verbatim under `pages/`, writes new pages into
@@ -112,7 +112,7 @@ logseq-wiki/
 │   ├── guide.md                 # Full setup and usage walkthrough
 │   ├── nextcloud-sync.md      # Nextcloud setup and conflict handling
 │   └── github-backup.md       # Optional: private repo off-site backup
-├── sources/                   # Example raw input to test your first Ingest
+├── example-sources/            # Example raw input to test your first Ingest
 │   └── getting-started.md
 ├── pages/                     # Logseq's native pages dir — also holds verbatim ingested sources
 │   └── contents.md            # Logseq sidebar — comprehensive table of contents
